@@ -1,0 +1,90 @@
+body {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 18px;
+}
+
+h1,
+h2,
+h3,
+.text-carusel {
+    font-family: 'Josefin Sans', sans-serif;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 22px;
+}
+
+.meniu,
+.subsol,
+.fundal-inchis {
+    background-color: darkslategray;
+    color: white;
+}
+
+.fundal-deschis {
+    background-color: whitesmoke;
+}
+
+.subsol a {
+    color: white;
+}
+
+.subsol a:hover {
+    color: gold;
+}
+
+.logo {
+    font-size: 24px;
+}
+
+.logo i {
+    color: gold;
+}
+
+.poza {
+    width: 100%;
+}
+
+.imagine-carusel {
+    height: 70vh;
+    object-fit: cover;
+}
+
+.text-carusel {
+    display: inline-block;
+    background-color: darkslategray;
+    color: white;
+    font-size: 26px;
+    padding: 8px 20px;
+}
+
+.card-header {
+    background-color: darkslategray;
+    color: white;
+}
+
+.pret {
+    color: darkslategray;
+    font-weight: 700;
+}
+
+.detalii {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.retele a {
+    font-size: 30px;
+    margin-right: 20px;
+}
+
+@media (max-width: 767px) {
+    .imagine-carusel {
+        height: 260px;
+    }
+}
